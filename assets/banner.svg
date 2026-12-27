@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">TokenScope</title><desc id="desc">A dark navy token-analysis design with streaming multilingual character blocks and an abstract analysis prism.</desc>
+<defs><linearGradient id="g"><stop stop-color="#10192f"/><stop offset="1" stop-color="#183e57"/></linearGradient><linearGradient id="a" x2="1" y2="1"><stop stop-color="#61f7c9"/><stop offset="1" stop-color="#51a9ff"/></linearGradient></defs>
+<rect width="1200" height="320" rx="24" fill="url(#g)"/>
+<g fill="none" stroke="#77bedd" stroke-opacity=".18"><path d="M0 60H1200M0 120H1200M0 180H1200M0 240H1200M0 300H1200"/><path d="M780 0V320M840 0V320M900 0V320M960 0V320M1020 0V320M1080 0V320M1140 0V320"/></g>
+<g font-family="system-ui,sans-serif"><text x="55" y="102" font-size="27" fill="#77f5d2" letter-spacing="4" font-weight="700">LOCAL TOKEN INTELLIGENCE</text><text x="50" y="192" font-size="87" fill="#eef8ff" font-weight="750">Token<tspan fill="#7ce7ec">Scope</tspan></text><text x="56" y="252" font-size="26" fill="#afc8dc">Measure text. Compare context. Model cost.</text></g>
+<g transform="translate(785 58)"><path d="M95 18 244 72 269 179 137 225 14 149 31 47Z" stroke="url(#a)" stroke-width="4" fill="#11223b"/><path d="m95 18 42 207M31 47 269 179M244 72 14 149" stroke="#62c6d3" opacity=".43" stroke-width="2"/><circle cx="137" cy="117" r="66" fill="none" stroke="#a4f9e8" stroke-width="2"/><circle cx="137" cy="117" r="42" fill="none" stroke="#a4f9e8" stroke-dasharray="4 10"/><path d="M96 140h22v-43h20v25h20V82h20v58h20" stroke="#65f1cc" fill="none" stroke-width="5" stroke-linejoin="round"/></g>
+<g font-family="monospace" font-size="21" fill="#b6cbdc"><text x="704" y="55">Aa</text><text x="1098" y="67">你好</text><text x="1074" y="278">اردو</text><text x="713" y="294">0101</text></g>
+</svg>
