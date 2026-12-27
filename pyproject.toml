@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tokenscope-local"
+version = "0.1.0"
+description = "Local token analysis, context planning, and transparent text cost estimates"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Syed Asim Ali Shah"}]
+keywords = ["tokenizer", "llm", "multilingual", "cost", "context-window"]
+classifiers = ["Programming Language :: Python :: 3", "License :: OSI Approved :: MIT License", "Topic :: Scientific/Engineering :: Artificial Intelligence"]
+
+[project.optional-dependencies]
+openai = ["tiktoken>=0.7,<1"]
+hf = ["tokenizers>=0.20,<1"]
+all = ["tiktoken>=0.7,<1", "tokenizers>=0.20,<1"]
+
+[project.scripts]
+tokenscope = "tokenscope.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+tokenscope = ["web/*.html", "web/*.css", "web/*.js"]
