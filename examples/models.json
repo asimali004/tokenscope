@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "models": [
+    {"id":"unicode","label":"Unicode codepoints","backend":"unicode","tokenizer":"unicode"},
+    {"id":"utf8","label":"UTF-8 bytes","backend":"utf8","tokenizer":"utf8"},
+    {"id":"cl100k-demo","label":"Demo A · cl100k_base","backend":"tiktoken","tokenizer":"cl100k_base","context_window":8192,"mapping_source":"Example only; no production model mapping asserted","pricing":{"currency":"USD","input_rate":"1.25","output_rate":"5","unit_tokens":1000000,"status":"illustrative","as_of":"2026-12-27","source":"Invented demonstration rate; not a provider quote"}},
+    {"id":"o200k-demo","label":"Demo B · o200k_base","backend":"tiktoken","tokenizer":"o200k_base","context_window":16384,"mapping_source":"Example only; no production model mapping asserted","pricing":{"currency":"USD","input_rate":"0.8","output_rate":"3","unit_tokens":1000000,"status":"illustrative","as_of":"2026-12-27","source":"Invented demonstration rate; not a provider quote"}}
+  ]
+}
